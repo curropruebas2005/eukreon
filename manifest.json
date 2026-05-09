@@ -1,0 +1,887 @@
+{
+  "GameVersion": "fabric-loader-0.18.4-1.21.1",
+  "server_ip": "212.192.28.109",
+  "server_port": 25680,
+  "remote_background_image": "https://eukreon-archivos.eukreon.workers.dev/assests/background_remoto.PNG",
+  "RemoteIconURL": "https://eukreon-archivos.eukreon.workers.dev/assests/icono_remoto.ico",
+  "RemoteAudioURL": "https://eukreon-archivos.eukreon.workers.dev/assests/background_music.mp3",
+  "RemoteSettingsPackURL": "https://eukreon-archivos.eukreon.workers.dev/EukreonSettings.zip",
+  "SettingsVersion": 3,
+  "files": [
+    {
+      "name": "accessories-fabric-1.1.0-beta.53+1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "51e6f6d52cb2523199ad36e5bc04802230f86904c35ac3dbf36e59c86b2c30d1"
+    },
+    {
+      "name": "accessories_compat_layer-fabric-0.1.12+1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "c77c281616618ee51bb4f9bced4708be6d1baa690b3e8564a68d04df9f080980"
+    },
+    {
+      "name": "AchievementOptimizer-fabric-1.21.1-2.1.0.jar",
+      "dest_folder": "mods",
+      "hash": "d430573927f20c9445042672e0e79822793021cde25bf2bbcad8524f0265954a"
+    },
+    {
+      "name": "Almanac-1.21.1-2-fabric-1.5.2.jar",
+      "dest_folder": "mods",
+      "hash": "fe375dc91dc9d10071090b989f7296dbddc968feb7bb24cf3b92ef2aed217d93"
+    },
+    {
+      "name": "almostunified-fabric-1.21.1-1.4.1.jar",
+      "dest_folder": "mods",
+      "hash": "c8971e150322678b9c4ea211b96d64364b05b64e3b5fe1cd9738ec2c62892183"
+    },
+    {
+      "name": "alternate-current-mc1.21-1.9.0.jar",
+      "dest_folder": "mods",
+      "hash": "75520a1ba75b7f1fb13508a111828c3406c509a0557c64b5b1f29862ab10d606"
+    },
+    {
+      "name": "AmbientSounds_FABRIC_v6.3.5_mc1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "01a8352e71522557a8a00ff2ce4593d2a4450030d2767c888d83ab45f40ec248"
+    },
+    {
+      "name": "appleskin-fabric-mc1.21-3.0.6.jar",
+      "dest_folder": "mods",
+      "hash": "9a19cec1294b1bc708392a08e6926dcb85d7378ec5ad909a4b6fcb8bc3bfeaa2"
+    },
+    {
+      "name": "architectury-13.0.8-fabric.jar",
+      "dest_folder": "mods",
+      "hash": "10cbbb6f5f96a2f1853b0cc68428424cec8903409517b299ff02350756b6399d"
+    },
+    {
+      "name": "astrocraft-1.5.1+1.21.jar",
+      "dest_folder": "mods",
+      "hash": "901a46bd99a4a732a07ed91bec91395dec9bd92a3a1e15291bbf9fa5d214fad7"
+    },
+    {
+      "name": "athena-fabric-1.21-4.0.4.jar",
+      "dest_folder": "mods",
+      "hash": "17033bcd7d5e3d6cc2196ef0720208277503588de2767b2c19259586fd25d96e"
+    },
+    {
+      "name": "Axiom-5.3.0-for-MC1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "2e4ea14974bf656904885bc3272bba27a7e8cad6e8c33e47c248bec05078f774"
+    },
+    {
+      "name": "backpacked-fabric-1.21.1-3.0.3.jar",
+      "dest_folder": "mods",
+      "hash": "c493fb3ecf9bf8521d11f542b8bff7e05f62d83fe5d5acd96937978bb682b291"
+    },
+    {
+      "name": "badgebox-fabric-1.3.0.jar",
+      "dest_folder": "mods",
+      "hash": "1c9a964eab0ed773842569d5de6d9e4b8c1aef4f99d672770290c191f33858a6"
+    },
+    {
+      "name": "balm-fabric-1.21.1-21.0.56.jar",
+      "dest_folder": "mods",
+      "hash": "928f71d90b0064ba450e31211273c87491af13f820b3c1992b26811e0bd22d38"
+    },
+    {
+      "name": "betterbiomeblend-1.5.2.jar",
+      "dest_folder": "mods",
+      "hash": "5f632bf837b9b3c28eeaa4182fef6b24634a492e793ca98e7ba1ec0ffbb11083"
+    },
+    {
+      "name": "betterchunkloading-fabric-1.21-5.5 (1).jar",
+      "dest_folder": "mods",
+      "hash": "fb10ea7a6c45b96b041631c2f7342af300228b321178796279cd7c49b8e7860d"
+    },
+    {
+      "name": "BetterF3-11.0.3-Fabric-1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "e0e4bb25fbe23b16b7574474ee9fde5cdc9757d05885bc43978f4ea5e8e258ad"
+    },
+    {
+      "name": "BetterThirdPerson-Fabric-1.21-1.9.0.jar",
+      "dest_folder": "mods",
+      "hash": "f9ec9dc6508b20d32a3c770ecc77641e8f87c98e298d58e2757a6ef14abbb457"
+    },
+    {
+      "name": "bookshelf-fabric-1.21.1-21.1.81.jar",
+      "dest_folder": "mods",
+      "hash": "df2dd3a3e75f2dbf56baf9bdb6cc0007f9c0efb0f2b2067f047ddf98ea1b49d8"
+    },
+    {
+      "name": "BuildPasteFabric-1.21v1.6.2.jar",
+      "dest_folder": "mods",
+      "hash": "7ffeee9cb5518d4bf8a4c146e5b70d40000d94a369d22dcb952c967cbe873857"
+    },
+    {
+      "name": "capturexp-fabric-1.7.3-1.3.0.jar",
+      "dest_folder": "mods",
+      "hash": "8f5ab9ce3ea2957f75033f3adc8a6195d303a96c3a8c1eebd1d5ee254bf88cf7"
+    },
+    {
+      "name": "carryon-fabric-1.21.1-2.2.4.4.jar",
+      "dest_folder": "mods",
+      "hash": "968ebd25576aaee7dcf1e839956e3749302a74516c55f9e3b8b5a3e4d1cf251b"
+    },
+    {
+      "name": "chipped-fabric-1.21.1-4.0.2.jar",
+      "dest_folder": "mods",
+      "hash": "1721c94365fd8d2d3c3fdcac7efbfd7e605daa7dfb8adc4c126c5bbde2820c79"
+    },
+    {
+      "name": "chunksending-fabric-1.21-2.8.jar",
+      "dest_folder": "mods",
+      "hash": "3cbf3001df6f11bea3dbd61cdddf548c158821feaa9f6fc36d67fdbabcb19f90"
+    },
+    {
+      "name": "Chunky-Fabric-1.4.23.jar",
+      "dest_folder": "mods",
+      "hash": "3412b170247dde7351e0945d857e713bedf6fae05ab300aa74d06ffbde0ca07e"
+    },
+    {
+      "name": "cloth-config-15.0.140-fabric.jar",
+      "dest_folder": "mods",
+      "hash": "33894e95da3af59014b39d126586d5241e07ea39f8618763e30dab637405f95f"
+    },
+    {
+      "name": "Clumps-fabric-1.21.1-19.0.0.1.jar",
+      "dest_folder": "mods",
+      "hash": "49e406cb2872e24a2d2dbe461b93f0c8fbee1748d14c2a941e54f785e3a1e1a7"
+    },
+    {
+      "name": "CMESuckMyDuck-1.1.1.jar",
+      "dest_folder": "mods",
+      "hash": "5e04cd059f657759cc6f0e94d0d666c3ddfc265f87302809a1cf82a5c8c34a4b"
+    },
+    {
+      "name": "cobbledgacha-fabric-1.21.1-3.0.3.jar",
+      "dest_folder": "mods",
+      "hash": "1eea99f3433331f667adac58af51401b9866cccaa30286dbd56031358f888838"
+    },
+    {
+      "name": "CobbleDollars-fabric-2.0.0+Beta-5.1+1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "5d8690980ecc79b5f33005dd274d148d0b9b7713ff5e8223c7011aa8bb08401a"
+    },
+    {
+      "name": "CobbleFurnies-fabric-1.0.jar",
+      "dest_folder": "mods",
+      "hash": "8d96608dc90c0c7d933ed0c1fa4159a30580edf550cc8c8ea2b42bfbde7bfd81"
+    },
+    {
+      "name": "cobblemon-additions-4.3.0.jar",
+      "dest_folder": "mods",
+      "hash": "333916c2d2a646937942e1b4fa9e7eaf0f7f546dc3dc0def90c90b2fff3632b3"
+    },
+    {
+      "name": "Cobblemon-fabric-1.7.3+1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "f7c25955176badc444ad6211fc556514fedbdba776227f105fe899f8819d74e3"
+    },
+    {
+      "name": "cobblemon-journey-mounts-1.7.2.jar",
+      "dest_folder": "mods",
+      "hash": "8a1f4a53c82eed2cd91803cc32dc30fa34a2920d11d96af0c92864dea4c5deb8"
+    },
+    {
+      "name": "cobblemon-trainer-battle-1.11.10+1.7.3.jar",
+      "dest_folder": "mods",
+      "hash": "e82966704db941e80481bf9bb0649540358e95bb91225330526c7b16d652124e"
+    },
+    {
+      "name": "cobblemonalphas-1.4.1.jar",
+      "dest_folder": "mods",
+      "hash": "c62be4d3ee441084a51b3cd6d6a40f2fd674f16c2412afbd328b0c50feac30d5"
+    },
+    {
+      "name": "cobblemonintegrations-fabric-1.21.1-1.1.6.jar",
+      "dest_folder": "mods",
+      "hash": "d070f29970e39c77da578c05c762bbec093fe796b3ea82bafe79012df4268c12"
+    },
+    {
+      "name": "cobblenav-fabric-2.2.5.jar",
+      "dest_folder": "mods",
+      "hash": "3fd669b03f152ab9f5ed3da71b25ea6b95944876367e6e289948bf8a1f159333"
+    },
+    {
+      "name": "Cobblepedia-Fabric-0.7.1.jar",
+      "dest_folder": "mods",
+      "hash": "01b4bd3c1caffcb82aa509515bb21d84adffebed0ba2d4deadfa675c06768294"
+    },
+    {
+      "name": "configurable-3.4.0+1.21.1-fabric.jar",
+      "dest_folder": "mods",
+      "hash": "67310d2f5cfc3a20a6b7dc60bd4d6f4f18f728cb044ea05b0935da79103ec127"
+    },
+    {
+      "name": "connectiblechains-2.5.7+1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "f2b98b471212fbef4d5ec4b3c26bb5b3c6f0a8d0db21f6993831a45a2f917754"
+    },
+    {
+      "name": "connectivity-fabric-1.21-7.6.jar",
+      "dest_folder": "mods",
+      "hash": "7abf008b1d8fb99a26a381f8998c3a12c4dad6506937c5289f78a4300dca132a"
+    },
+    {
+      "name": "continuity-3.0.0+1.21.jar",
+      "dest_folder": "mods",
+      "hash": "99fd46b834874d167ea2349a9a72947cbfa7192f927aa99bbeb4b0637aa208d4"
+    },
+    {
+      "name": "Corgilib-Fabric-1.21.1-5.0.0.9.jar",
+      "dest_folder": "mods",
+      "hash": "aba14ed834db4703cb7e584f7b3d8c5a5d54490b77ba7f307ef102e9a770b79e"
+    },
+    {
+      "name": "CraftTweaker-fabric-1.21.1-21.0.38.jar",
+      "dest_folder": "mods",
+      "hash": "0232ca9d69713f366eecec58838772848d969028b6bfe283cde86ac712ede361"
+    },
+    {
+      "name": "CrashAssistant-fabric-1.20.2-1.21.4-1.11.6.jar",
+      "dest_folder": "mods",
+      "hash": "70004e11a4c11316b42b0d267df7a222ea373444a97f33274a49b87cb1336ce5"
+    },
+    {
+      "name": "CreativeCore_FABRIC_v2.13.29_mc1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "c8fdf6d3407d45e9082ff14f83287c44324aeea3437b6fb70a4114eb8147afe7"
+    },
+    {
+      "name": "cupboard-fabric-1.21-2.9.jar",
+      "dest_folder": "mods",
+      "hash": "3a68c395d12e5313246d1576c9ca8815d4d8b4adedaf4236d7b8b4a48fdd82f7"
+    },
+    {
+      "name": "CustomNPCs-Unofficial-Fabric-1.21.1.20260124.jar",
+      "dest_folder": "mods",
+      "hash": "b40f5a9e88789444d223c715853ae24c379cb7e13f26e84143ba6c6f8667f5a0"
+    },
+    {
+      "name": "Debugify-1.21.1+1.0.jar",
+      "dest_folder": "mods",
+      "hash": "e61e83875190150337a2366d9374f04865654de7bdf83e6ab29d9915899f8d7a"
+    },
+    {
+      "name": "decocraft-nature-1.0.5-1.21.1-fabric.jar",
+      "dest_folder": "mods",
+      "hash": "49b34a96937026473c589d907db75dd7121a85568702ddbc3fce3e2b93fffe28"
+    },
+    {
+      "name": "dungeons-and-taverns-v4.4.4.jar",
+      "dest_folder": "mods",
+      "hash": "6ba41e48f6bfec81567e1805b43c4a8f51b4ab5f360a3c211805ebfb070642da"
+    },
+    {
+      "name": "DungeonsArise-1.21.1-2.1.68-fabric-release.jar",
+      "dest_folder": "mods",
+      "hash": "914190f6f899fca0f4b67595c6f7c53f8c736f6d1049a48fef8cfba46871d865"
+    },
+    {
+      "name": "DungeonsAriseSevenSeas-1.21.x-1.0.4-fabric.jar",
+      "dest_folder": "mods",
+      "hash": "ea7ab0c46a2d7dfd51f8b08e4285583f43d5b818f98ad2ede45b63f159c96f33"
+    },
+    {
+      "name": "eating-animation-1.21+1.9.72.jar",
+      "dest_folder": "mods",
+      "hash": "0290d5c286dc10bf5d402ed7a28f17af5a06973d6a69ae73c6dcaceae79e5456"
+    },
+    {
+      "name": "emi-1.1.22+1.21.1+fabric.jar",
+      "dest_folder": "mods",
+      "hash": "6da00a8d13cad6e55abaa3032d80ff4d1d1520146b683f1ca7c029e01718fe05"
+    },
+    {
+      "name": "enhancedblockentities-0.10.2+1.21.jar",
+      "dest_folder": "mods",
+      "hash": "61396ddd5990ae8177165492067c4b02e2ebacbd7be3e97eb37a46aae13c9679"
+    },
+    {
+      "name": "entityculling-fabric-1.10.1-mc1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "5ba051e8d9110ba14e619fbc2dfe5b91eb013792727532a93711368211c6fd1e"
+    },
+    {
+      "name": "entity_model_features_1.21-fabric-3.1.1.jar",
+      "dest_folder": "mods",
+      "hash": "5509905f41f6ec341bddb3083cb9febb80a5c32c46045801d3f5923ef65499e0"
+    },
+    {
+      "name": "entity_texture_features_1.21-fabric-7.1.jar",
+      "dest_folder": "mods",
+      "hash": "d1b54ad6fd34eaf7187fb62556f2c5cacdc2ea3023a6217e3b2d823285aea148"
+    },
+    {
+      "name": "fabric-api-0.116.11+1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "b791de6f6dce9c58d4ea2af6c713bbcc6dc64d0a5995a8bad6f225ee58cf17d2"
+    },
+    {
+      "name": "fabric-language-kotlin-1.13.9+kotlin.2.3.10.jar",
+      "dest_folder": "mods",
+      "hash": "fecd5e6dd6ae76814ba92136b417912c19b19ec76ea451cede472cd29cdecf91"
+    },
+    {
+      "name": "FarmersDelight-1.21.1-3.2.5+refabricated.jar",
+      "dest_folder": "mods",
+      "hash": "023bb687d0453dec1ad5de17c4d55a750bb0144046d6ad37022f99ef0a39fa4d"
+    },
+    {
+      "name": "fastasyncworldsave-fabric-1.21-2.6.jar",
+      "dest_folder": "mods",
+      "hash": "8ad6b20252f3a272fcd0c36f8da5f957b2fc357bdb0db4c1290b1379eebe1a2f"
+    },
+    {
+      "name": "FastFurnace-1.21.1-9.0.1.jar",
+      "dest_folder": "mods",
+      "hash": "57465b263aea938b909c4d5d79d541892c1fdcd0ce27c8a29e99074d5ca0402f"
+    },
+    {
+      "name": "FastWorkbench-1.21.1-9.1.3.jar",
+      "dest_folder": "mods",
+      "hash": "de7488be806295053cfbf1bfc5133597545844c23ea20e58f9ac7c885f2d0941"
+    },
+    {
+      "name": "FauxCustomEntityData-fabric-1.21.1-13.0.1.jar",
+      "dest_folder": "mods",
+      "hash": "788bc26585ab393c5b956e7a163d73643fa80c8b89b29bb266e8537b23b163ee"
+    },
+    {
+      "name": "ferritecore-7.0.3-fabric.jar",
+      "dest_folder": "mods",
+      "hash": "98c3ab1d5aab8f14b5d082d3f1a467727fd335f02d124555c94339761c4c18f2"
+    },
+    {
+      "name": "fightorflight-fabric-0.10.7.jar",
+      "dest_folder": "mods",
+      "hash": "28b05dd0665cbaf24ace09305ac162758ef8a832f55b9965088645b487a4d070"
+    },
+    {
+      "name": "Flashback-0.39.4-for-MC1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "c2f4fc877f5cca1edf2c6cd2128efdfa6a6e8c9477987a217bf2d33f438d4947"
+    },
+    {
+      "name": "ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+      "dest_folder": "mods",
+      "hash": "2e3a8f0e3bda85a7d722720e7ce879cbd9d028d9395c6fc224d329b3c982d9b1"
+    },
+    {
+      "name": "framework-fabric-1.21.1-0.13.11.jar",
+      "dest_folder": "mods",
+      "hash": "5d15360a4fffa8699562c700b5b0e97f0fd0b63006f0c1dbe2fec2b60022117d"
+    },
+    {
+      "name": "fzzy_config-0.7.6+1.21.jar",
+      "dest_folder": "mods",
+      "hash": "323dc065cc3aaeb7f908be7e5d31070a25d4188b433ed770a79700ef8f5e8f7d"
+    },
+    {
+      "name": "gachamachine-fabric-1.21.1-2.0.2.jar",
+      "dest_folder": "mods",
+      "hash": "9b6a7ea109e438a92b5e2369175c0b3116b2f754d40d82241a940cf54ad98676"
+    },
+    {
+      "name": "geckolib-fabric-1.21.1-4.8.4.jar",
+      "dest_folder": "mods",
+      "hash": "905df8858ed4aa3a5c2a845b7c83bf1e3274c348d8e623269e7e245a3e2e647d"
+    },
+    {
+      "name": "Geophilic v3.4.6.mod.jar",
+      "dest_folder": "mods",
+      "hash": "6da4e3e8691d2a950685601af3a24269137496a5aa37ce423d070aa5f69f0da6"
+    },
+    {
+      "name": "getittogetherdrops-fabric-1.21-1.3.1.jar",
+      "dest_folder": "mods",
+      "hash": "71d1e5e660cec0e5779a9c3be95fd677e8c465520eb8239d1fd299643880dfa4"
+    },
+    {
+      "name": "gpumemleakfix-fabric-1.21-1.8.jar",
+      "dest_folder": "mods",
+      "hash": "c7b1abe0577f4e02dde9924e6f411d09b2ea5dd8c8f4ef7ba2659d6dc8d55f4b"
+    },
+    {
+      "name": "HMI 4.3 - 1.21.(1).jar",
+      "dest_folder": "mods",
+      "hash": "8fef74afd768f25621bd63b8df35c22f5b9eb35cdec91a360c6335e41890e24c"
+    },
+    {
+      "name": "Iceberg-1.21.1-fabric-1.3.2.jar",
+      "dest_folder": "mods",
+      "hash": "9214790af6fb75c19ef6b95e0e47999addf018e8c7a1630a5118c4252e6d8d36"
+    },
+    {
+      "name": "ImmediatelyFast-Fabric-1.6.10+1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "211a6784185e9a5e7f631c38de35c580a8b88b2f30eb6850216497bbaefc7cf9"
+    },
+    {
+      "name": "immersive_optimization-fabric-1.21-0.1.4.jar",
+      "dest_folder": "mods",
+      "hash": "97f354bfaf80e50ce90993f9893e60104cef4bd52cd2353e05b7ba817658caa8"
+    },
+    {
+      "name": "iris-fabric-1.8.8+mc1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "b5ad39a6cb113ca0a1765f06689f9f4b29ccd0c81247de90b06c42f5da1092f5"
+    },
+    {
+      "name": "ItemBorders-1.21-fabric-1.2.5.jar",
+      "dest_folder": "mods",
+      "hash": "8626b229a4de5d6453f8cca4280084f188ea900252cf0b1e00c1bd2080fc32f3"
+    },
+    {
+      "name": "Ixeris-3.8.6+1.21.1-fabric.jar",
+      "dest_folder": "mods",
+      "hash": "e697edc0d1bf565d34efce7c55a5518b2a6d44af60311cdd13434286aa626c35"
+    },
+    {
+      "name": "Jade-1.21.1-Fabric-15.10.5.jar",
+      "dest_folder": "mods",
+      "hash": "b78e8f6e0e3d0148ae3b042c484d11bc5c53a81fbe71a9dcbc750338f4dce386"
+    },
+    {
+      "name": "krypton-0.2.8.jar",
+      "dest_folder": "mods",
+      "hash": "94f195819b24e5da64effdc9da15cdd84836cc75e8ff0fd098bab6bc2f49e3fe"
+    },
+    {
+      "name": "Ksyxis-1.4.1.jar",
+      "dest_folder": "mods",
+      "hash": "66e73c1fdfc7fffeb7f0f3cbd80c09f6e8dc92049de8e9f2876596438f389702"
+    },
+    {
+      "name": "language-reload-1.7.5+1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "ce0905de8bdcaf50688d80c84374d23b010fd8ded0cfa2c6b0f8b30469183b64"
+    },
+    {
+      "name": "leaky-fabric-1.21-2.4.jar",
+      "dest_folder": "mods",
+      "hash": "c6581abe5cb0397b266a505b65f6bf0b27f0358f5973becaf5131b85ba19846f"
+    },
+    {
+      "name": "LegendaryMonuments-7.8.jar",
+      "dest_folder": "mods",
+      "hash": "5507d1f3f5c9d4afe1db3aac7ae20f88b491daaeb3aa7edc150cca8ad6fefcfc"
+    },
+    {
+      "name": "LegendaryTooltips-1.21.1-fabric-1.5.5.jar",
+      "dest_folder": "mods",
+      "hash": "b026c93b3a52201468c7fdf24e144fc06154a27e50344c0a3f651d50710cd8d4"
+    },
+    {
+      "name": "letmedespawn-1.21.x-fabric-1.5.0.jar",
+      "dest_folder": "mods",
+      "hash": "abeac43f78a915cfa0c855fa945f07601a1509064079c4c8640c7105ba6ac554"
+    },
+    {
+      "name": "lithium-fabric-0.15.3+mc1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "a1eb3b150b559b0c0976f628ffd5f791458b98891634211b2727ff7857d157b8"
+    },
+    {
+      "name": "logbegone-fabric-1.21.1-1.0.3.jar",
+      "dest_folder": "mods",
+      "hash": "7241bf846a7baa3a007fbad696e27869d4d38975fe6c698315c1e44753f2982c"
+    },
+    {
+      "name": "lootintegrations-fabric-1.21-4.7.jar",
+      "dest_folder": "mods",
+      "hash": "e3219c1c99a7c133eb6f6bf67c4bb7032015ff876dd43f81c7f2704a78a7997f"
+    },
+    {
+      "name": "lootintegration_wda-1.7.jar",
+      "dest_folder": "mods",
+      "hash": "3236f974615fb8736cf0d8211d8885dd230260c8a3999cd3c14a7c6d1fa0e42b"
+    },
+    {
+      "name": "mcw-mcwfences-1.2.1-mc1.21.1fabric.jar",
+      "dest_folder": "mods",
+      "hash": "32408564efb67ed8b02023365d19a31e80c859dbfc0e977790eb12e3a6095cba"
+    },
+    {
+      "name": "mcw-mcwwindows-2.4.2-mc1.21.1fabric.jar",
+      "dest_folder": "mods",
+      "hash": "c887517505ec2568839475d625967ea2277f190f238043d1caa3f7562ff8f77d"
+    },
+    {
+      "name": "mega_showdown-fabric-1.7.3+1.7.3+1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "321165207465478b8d7aaa52d01f305c6cbd85ea7db00d32255fd990583f69b0"
+    },
+    {
+      "name": "memorysweep-1.21.1-1.1.2-fabric.jar",
+      "dest_folder": "mods",
+      "hash": "16ccb58df4eb9602cc26521ca49609644488c63c85a2cf2673d0e4810a7bbed1"
+    },
+    {
+      "name": "midnightlib-fabric-1.9.2+1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "8bb0239ae90ae97c37e5c6d2530e4a6fb718714aa14254aff9f1677bed83628a"
+    },
+    {
+      "name": "modelfix-1.21-1.6-fabric.jar",
+      "dest_folder": "mods",
+      "hash": "53a0701f3583e2b794825858d2e4b7613df8b2dd22c277544c4b55f4bd08537a"
+    },
+    {
+      "name": "modernfix-fabric-5.25.1+mc1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "3ce5a9ce75066961b7fa5382692bb1387cc3536cc984b064ab7d70b97f3c674c"
+    },
+    {
+      "name": "modmenu-11.0.3.jar",
+      "dest_folder": "mods",
+      "hash": "a45a12807a29f0e5b23b87cd380fd6fe8589ffe4a665cadce234168a4dabe428"
+    },
+    {
+      "name": "moonlight-1.21-2.29.20-fabric.jar",
+      "dest_folder": "mods",
+      "hash": "da32d89dea5c84f76bd6f21aee7a1ff4c654b480ac844c3d3e2b3f45b268ab7f"
+    },
+    {
+      "name": "moreculling-fabric-1.21.1-1.0.7.jar",
+      "dest_folder": "mods",
+      "hash": "2dc25af76f194e7bbc1b8f1b40625cd6705079c3c63de8b19c94cdd53e979530"
+    },
+    {
+      "name": "MoreShieldVariants-1.3.11+1.21(.1)-Fabric.jar",
+      "dest_folder": "mods",
+      "hash": "cd62cfd5d1674078bace225a3b80e5cd45aca6e9a0c428980c687661feaa47c4"
+    },
+    {
+      "name": "naturespirit-2.2.5-1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "a5edd567e1348ccfd63b75668d919ed7ff2003a9dd428e5d403ffa5096508ff3"
+    },
+    {
+      "name": "neruina-3.2.2+1.21.1-fabric.jar",
+      "dest_folder": "mods",
+      "hash": "e25c8b1fb386e9f311725c6b98c87a9a06eab586a9f40a69e5f63f3c768c1864"
+    },
+    {
+      "name": "niftycarts-21.1.1.jar",
+      "dest_folder": "mods",
+      "hash": "ed999ceca5abd949d7bcc00baa83e270440f4e56c778e404c0686900d20d9ae2"
+    },
+    {
+      "name": "noisium-fabric-2.7.0+mc1.21-1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "d7e471aae3fc221f3fc31104b996b2b6f2dd592a5a9c79da4a8ef310efbea315"
+    },
+    {
+      "name": "Not Enough Recipe Book-FABRIC-0.4.3+1.21.jar",
+      "dest_folder": "mods",
+      "hash": "0f2f8d670bc6aa2f76b030acfd8ad6e4c38595be231d08006c51fe4328302bf3"
+    },
+    {
+      "name": "noxesium-2.3.3.jar",
+      "dest_folder": "mods",
+      "hash": "62e9407835ecf86b462eba23e9701d919978459d0ff576bd7116fd8a1d3b72e2"
+    },
+    {
+      "name": "observable-5.4.4.jar",
+      "dest_folder": "mods",
+      "hash": "738ba288b0e5630f0c1bccaf04ba181205cbf98fb421c9d8a782e75d5f7e356e"
+    },
+    {
+      "name": "OctoLib-FABRIC-0.6.1+1.21.jar",
+      "dest_folder": "mods",
+      "hash": "fd79df74a30c288012bbac26faa2bb0eefc32ac5e11bbb48da322dc5d0217ca8"
+    },
+    {
+      "name": "Oh-The-Trees-Youll-Grow-fabric-1.21.1-5.2.1.jar",
+      "dest_folder": "mods",
+      "hash": "6c3fbc60fa4e20abf85b89d75d59b0b98c662be116ef83814c0feada145ad42b"
+    },
+    {
+      "name": "OpenLoader-fabric-1.21.1-21.1.5.jar",
+      "dest_folder": "mods",
+      "hash": "95b48a53035f1b7193916b8202637a582d6680ebdcdb0ce6a0c6c0427a443483"
+    },
+    {
+      "name": "owo-lib-0.12.15.4+1.21.jar",
+      "dest_folder": "mods",
+      "hash": "825180ce17bc012fb450653b14df9f32479dcdd073fc3f133bb47462f5a63cec"
+    },
+    {
+      "name": "packed_packs-fabric-2.1.0+1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "1cf5448df7f2d5e38e00958be74820575a7afe264c7b6cf14a52a1240bbf3992"
+    },
+    {
+      "name": "packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
+      "dest_folder": "mods",
+      "hash": "2979a8a3f44e5d5df4f9f6315d18c220f3debf736bb8a2c2740acdfb13bd820f"
+    },
+    {
+      "name": "papi-1.21.1-fabric-1.0.1.jar",
+      "dest_folder": "mods",
+      "hash": "ecaf1bc8cf7b9e705a99f51e193e65810cb8fa8d02ef46122c8efa9cd9a48dc2"
+    },
+    {
+      "name": "particle_core-0.3.3+1.21.jar",
+      "dest_folder": "mods",
+      "hash": "e7cfef3eb16d5b73c00915a5f2b820d66555c23d13e0636125d7b07384a443e4"
+    },
+    {
+      "name": "Patchouli-1.21.1-93-FABRIC.jar",
+      "dest_folder": "mods",
+      "hash": "e47e08397078ad152a61fb95a5dfd4f86f3a3b8b21b131025d3adbfe96538c3a"
+    },
+    {
+      "name": "placeholder-api-2.4.2+1.21.jar",
+      "dest_folder": "mods",
+      "hash": "c0187ee299527ac7a3e0b1e83601dcdc0de631e286fe41e6be1a75958ea8e443"
+    },
+    {
+      "name": "polymorph-fabric-1.1.0+1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "bc47b33c864b463167998680c296f513e6d06b42de6db03db0f274ae1f2ee671"
+    },
+    {
+      "name": "prickle-fabric-1.21.1-21.1.11.jar",
+      "dest_folder": "mods",
+      "hash": "d6d639078aecb72770f287d8253e4634114e2536ac9a2ad6ec5f442eb27dd07f"
+    },
+    {
+      "name": "Prism-1.21.1-fabric-1.0.11.jar",
+      "dest_folder": "mods",
+      "hash": "244504f9730a6581e674b4e40ed399c5b08aa240a24aec49147338024eccbad7"
+    },
+    {
+      "name": "reactivemusic-1.2.2+1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "f0c92092d548c393f56cedcbcde26ff7b75bcc16658d8836f4f276e69c6d5839"
+    },
+    {
+      "name": "redirected-fabric-1.0.0-1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "f66b6c58e5eb217b9473b9002577601754b8a157e37394ba892051cea9fd3453"
+    },
+    {
+      "name": "renderscale-fabric-1.21.1-1.3.5.jar",
+      "dest_folder": "mods",
+      "hash": "b1c78a85530caa71a7c46f659bed4c9cc36f32905b2df1da0d3e0ba85e820ad0"
+    },
+    {
+      "name": "resourcefulconfig-fabric-1.21-3.0.11.jar",
+      "dest_folder": "mods",
+      "hash": "8c2624ddeda09d00c42095a37281dc502c6dcaffae68a3e08c3ea57fef28425e"
+    },
+    {
+      "name": "resourcefullib-fabric-1.21-3.0.12.jar",
+      "dest_folder": "mods",
+      "hash": "93064c5aff85bf5e6385470f311fd1c7de172f58b02fefb1d2920db76f8cd8b5"
+    },
+    {
+      "name": "SafePastures-1.1.1+1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "41d1c286db3e02a3249346a5efda6f95799ab895aa40c03a87cdcd81a95e4b45"
+    },
+    {
+      "name": "ScalableLux-0.1.0.1+fabric.d0d58ab-all.jar",
+      "dest_folder": "mods",
+      "hash": "f32ed8d825c7af90b14ab9f7bbe1293818bcf411fea104ae20d18ecde30f8387"
+    },
+    {
+      "name": "serene_shrubbery-fabric-1.0.0+mc1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "7f42fb91118630b7e70364b852069416d3b27d94948dd4973a5e70da60485222"
+    },
+    {
+      "name": "servercore-fabric-1.5.10+1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "63ab514e7af336a0cce46c33bbe558f8cce44f2a17422116af18ea45bc704e31"
+    },
+    {
+      "name": "skinlayers3d-fabric-1.11.1-mc1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "4c2cf9b014634d45d17be380e32e2d964b9a9540f9876b7416ef0d09cd8161a5"
+    },
+    {
+      "name": "sodium-extra-fabric-0.6.0+mc1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "1a7434e444c851d82efbe3d5a8fd2dbb142e9bdf0012d7c6a0e4741c641b1a2d"
+    },
+    {
+      "name": "sodium-fabric-0.6.13+mc1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "e04599514d88e41765f710eeba59e3814909833396bc11b977f48fc2e7e50353"
+    },
+    {
+      "name": "sootychimneys-fabric-1.3.4.jar",
+      "dest_folder": "mods",
+      "hash": "e165121f19ecfb7cfa20f48476fcb26560103266cd5923a4ab1df8c219222944"
+    },
+    {
+      "name": "sophisticatedbackpacks-1.21.1-3.23.4.3.106.jar",
+      "dest_folder": "mods",
+      "hash": "2c099bfd5dc02ace6e73ffd9259940b0597cd4da7216a53a2c60c6732900d6aa"
+    },
+    {
+      "name": "sophisticatedcore-1.21.1-1.2.9.21.168.jar",
+      "dest_folder": "mods",
+      "hash": "3c71a04d5b03cdf9d9fe50e71849fdf11291dd1fab149621e35688ef6e516054"
+    },
+    {
+      "name": "structureessentials-fabric-1.21-4.8.jar",
+      "dest_folder": "mods",
+      "hash": "838da321ddf3fc769e6944c5008b47870b6ee5638d874ac82475dbef62248bb8"
+    },
+    {
+      "name": "structure_layout_optimizer-fabric-1.0.12.jar",
+      "dest_folder": "mods",
+      "hash": "38c4066ded870f21d60deeb2e05cb30d00d1db0f930c92f8fdd2f85098cb03fe"
+    },
+    {
+      "name": "supplementaries-1.21-3.5.27-fabric.jar",
+      "dest_folder": "mods",
+      "hash": "6160130f3198707b9aa5dea5560c0692f36a8543026f4922da0e498a84d30534"
+    },
+    {
+      "name": "swinginglanterns-1.21.1-1.4.0.jar",
+      "dest_folder": "mods",
+      "hash": "0247cbfbc81345ff778c85a87e27d21fd2eb734aaa100495946cfc5cf952230f"
+    },
+    {
+      "name": "TerraBlender-fabric-1.21.1-4.1.0.8.jar",
+      "dest_folder": "mods",
+      "hash": "f87e94a7fa1227711c3f8aea9ffac7a14e0c7be212fe50ddee95d2c6ba723cac"
+    },
+    {
+      "name": "timcore-fabric-1.7.3-1.32.0.jar",
+      "dest_folder": "mods",
+      "hash": "8daaf896de6bc2ee0c097ff24659d248d800a31d7a8373c93a9790d2afb48d1d"
+    },
+    {
+      "name": "ToadLib-1.4.3-1.21-1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "923990a5e14f0514048b7cf2b3e891febaa789576197c3dd93428730c0d77ca8"
+    },
+    {
+      "name": "translatorpp-fabric-2.2.3+1.21.0-4.jar",
+      "dest_folder": "mods",
+      "hash": "fe377945e68c0b5af3ebe524b9d745f16c0896b2eecb0ac0219441f69e61d2a8"
+    },
+    {
+      "name": "trinkets-3.10.0.jar",
+      "dest_folder": "mods",
+      "hash": "349fd2aa8930b232050ee5304db55e4ef738b017971afe7c84acd589a95fda2f"
+    },
+    {
+      "name": "txnilib-fabric-1.0.24-1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "814ea0db4bddf0bbc7beb316490e5f709e067203bbe1b8780ef3b2dde267ccc3"
+    },
+    {
+      "name": "vanillin-fabric-1.21.1-1.1.3.jar",
+      "dest_folder": "mods",
+      "hash": "7552ea4b234b8bc5ddb49a2244270cc639cf14851233f480ab088bb87f93ab25"
+    },
+    {
+      "name": "voicechat-fabric-1.21.1-2.6.16.jar",
+      "dest_folder": "mods",
+      "hash": "a58e91a12533fee9c569c890443f415dc39226893ed7b0c7b45e58ef4c21096d"
+    },
+    {
+      "name": "wakes-0.4.1+1.21.1.jar",
+      "dest_folder": "mods",
+      "hash": "2ba269063a5655eb8b32909c0ea6d486f61afcae202aa236fe3a6fefc57d43f9"
+    },
+    {
+      "name": "waystones-fabric-1.21.1-21.1.29.jar",
+      "dest_folder": "mods",
+      "hash": "f08e2e630c567d1a082c5f8fadee61af0922e811aa4f05881618e02af0a87991"
+    },
+    {
+      "name": "xaerominimap-fabric-1.21.1-25.3.10.jar",
+      "dest_folder": "mods",
+      "hash": "51e52058f947323fcf2d6cd495dbdc42e9937beb916a1d976f78a702fb08aaef"
+    },
+    {
+      "name": "xaeroworldmap-fabric-1.21.1-1.40.11.jar",
+      "dest_folder": "mods",
+      "hash": "57861a4496fd5c714cf67d53539c8612dbd88543605c7e4b9b23ecc819c0a601"
+    },
+    {
+      "name": "yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
+      "dest_folder": "mods",
+      "hash": "6ab420b7d1326fc9851b96a8967504bd644da421ed6438ceb9a9d9c993a408b1"
+    },
+    {
+      "name": "youre-in-grave-danger-fabric-2.4.18.jar",
+      "dest_folder": "mods",
+      "hash": "4ae15574b52062f1cb3524138cde0a8e2fe537061186a9e31c0847b423aafbf9"
+    },
+    {
+      "name": "-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip",
+      "dest_folder": "resourcepacks",
+      "hash": "c433f3d831e86faa956836bf327ca00151bd813d1a8ab36aa064d518a58790f7"
+    },
+    {
+      "name": "Better-Leaves-9.5.zip",
+      "dest_folder": "resourcepacks",
+      "hash": "5480640cb2f7674da4f2897ebc48b29a436706614160f4d4d8ad0ead5150fea6"
+    },
+    {
+      "name": "Cobblemon Classic Grass Pack v2.1 MC1.21.1.zip",
+      "dest_folder": "resourcepacks",
+      "hash": "4386b800db3f7710c23f5ead9c911c9f265831a02e74c704f7cc29fcd9070880"
+    },
+    {
+      "name": "Cobblemon Interface v1.6.0.zip",
+      "dest_folder": "resourcepacks",
+      "hash": "eb40bd047c2e1443c43731e4d1ef1b9d7d0624476336f540b52a3e8fcb9eb315"
+    },
+    {
+      "name": "E19 Cobblemon Minimap Icons.zip",
+      "dest_folder": "resourcepacks",
+      "hash": "8732ecb1ee0b8cceda4ad973ffcf53e0c6689f503652320107d2569c0cd7f9ba"
+    },
+    {
+      "name": "Fancy Crops v1.3.zip",
+      "dest_folder": "resourcepacks",
+      "hash": "0c26af02ec87d523e195cab9638391febbc0ce39bff3a8978d44b88e28771755"
+    },
+    {
+      "name": "FreshAnimations_v1.10.4.zip",
+      "dest_folder": "resourcepacks",
+      "hash": "8e44b29560d2e7d952c0a4f77f0451e6dcb048f827189bffc712b446be8de7f2"
+    },
+    {
+      "name": "Fully Hisuian Starters 1.1.1.zip",
+      "dest_folder": "resourcepacks",
+      "hash": "a12cbdd26881621404bce13b7ce022aa18872067bdfefaa80d8d1c22bd6fc4b0"
+    },
+    {
+      "name": "Hold My Pokeballs+1.21.1.zip",
+      "dest_folder": "resourcepacks",
+      "hash": "1684138dc3046f7213a4c0e3871d7bbbbd22c8c140a352945df7beff801a3e0b"
+    },
+    {
+      "name": "jor'sCobbelemonMuiscPack2.0.zip",
+      "dest_folder": "resourcepacks",
+      "hash": "f144ed79550f12c2e7e22fa3ddd35d94238e8fb75eaf9c1986bef6bd07010d81"
+    },
+    {
+      "name": "Xaero's Vanilla GUI.zip",
+      "dest_folder": "resourcepacks",
+      "hash": "814e73891d9fbbfb1a0e217e3ea901616414b8d65d269e8cbda101ce625df29d"
+    },
+    {
+      "name": "XaerosCobblemon-3.0.4_stars+1.7.0.zip",
+      "dest_folder": "resourcepacks",
+      "hash": "0dc4a6d107da965c89362a37e1303a4c64bf824f377a880fc14934c664dbddc9"
+    },
+    {
+      "name": "Solas Shader V3.5.zip",
+      "dest_folder": "shaderpacks",
+      "hash": "f576390b1761d8c9ae6b96e2a1456bd892557b8de81a48299ed11f5af5abee79"
+    }
+]
+}
